@@ -1,4 +1,4 @@
-Here's the full list of the Puzzlescript forks merged into this one (along with some notes about how they work together here):
+Here's the full list of the Puzzlescript forks merged into this one (along with some notes about how they work together here). All of the used forks & original repo are licenced under MIT, and so is this repo: see the readme for more info.
 
 ## [PuzzleClick by ThatScar](https://github.com/ThatScar/PuzzleScript)
 Allows you to create objects on tiles the mouse interacts with. [More info here](https://github.com/ThatScar/PuzzleScript/blob/master/README.md).
@@ -17,5 +17,10 @@ Adds in variable sprite size, level selection, and a few more things (including 
 
 Notes:
 - The level select looks slightly different from Dario's fork, mostly to fit more levels on the screen.
+- The `case_sensitive` prelude flags seems to behave unpredictably when used with functionality from the other forks. Thread carefully.
 
-All of the used forks & original repo are licenced under MIT, and so is this repo. 
+## [Jack Lance's branch](https://github.com/JackLance/PuzzleScript)
+This adds a single feature that is especially useful for worlds that take place on gigantic maps. There's no documentation for this fork, so let me quickly describe how it works: if you set the `local_radius` flag to a whole number, then the game will only check rules that are in that amount of tiles (a square radius) around the player (or one of the players if you have multiple players in the level). If you still want to have rules to be checked anywhere on the level, preface it with `global`. You generally don't need to use this unless you have a really big level, a ton of rules, and your game would otherwise run slowly (for example like [Jack Lance's ENIGMASH](https://jacklance.github.io/PuzzleScript/editor.html?hack=cfdcc6e23f1fb3e9de2fd42fafaf4d4c)).
+
+Notes:
+- Acts strangely for mouse-controlled games, you can still place objects outside of the radius using the mouse.
