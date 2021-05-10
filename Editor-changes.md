@@ -8,7 +8,7 @@ This page lists major changes that don't influence the games themselves, but do 
   - Useful to keep the text readable without impacting the game view too much.
 - In the level editor, you can scroll the mouse wheel to jump from one item to the next.
 - If you save a project, the current `title` will be displayed in a console message, so you can double check if it saved under the right name.
-- Share works, but it uses the alternate Github authentication method from Clément Sparrow's branch. For more info & to log in, see [this page](https://auroriax.github.io/PuzzleScript/auth_pat.html).
+- Share works, but it uses the alternate Github authentication method from [Clément Sparrow's Patternscript](https://github.com/ClementSparrow/Pattern-Script). You can [see more info & log in here](https://auroriax.github.io/PuzzleScript/auth_pat.html).
 
 ## Tricks from Vanilla Puzzlescript
 I'd like to add a few extra tricks that are available in the vanilla Puzzlescript editor, but easily overlooked (and, of course, also available here):
