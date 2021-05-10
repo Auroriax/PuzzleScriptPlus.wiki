@@ -8,14 +8,14 @@ This page lists major changes that don't influence the games themselves, but do 
   - Useful to keep the text readable without impacting the game view too much.
 - In the level editor, you can scroll the mouse wheel to jump from one item to the next.
 - If you save a project, the current `title` will be displayed in a console message, so you can double check if it saved under the right name.
+- Share works, but it uses the alternate Github authentication method from Clément Sparrow's branch. For more info & to log in, see [this page](https://auroriax.github.io/PuzzleScript/auth_pat.html).
 
-Current limitations:
-- Share does NOT work. You can use export, or you can upload your game as a gist on gist.github.com. 
-  1) Log in, then make a gist with a file called `script.txt`, and copy your Puzzlescript source code in there. 
-  2) Save the project, and you should get an URL like `https://gist.github.com/Auroriax/deda0618eb725a5d71ed60ec6fbbc0aa`. 
-  3) Now, you can link to your project by appending the last bit of that url to `https://auroriax.github.io/PuzzleScript/play.html?p=`. So in this example, you'd get `https://auroriax.github.io/PuzzleScript/play.html?p=65c0e7ab38cfc25806e11a6dcacfb3ad`. 
-And you can also use this to update your game later, so it's super handy!
-
+## Tricks from Vanilla Puzzlescript
 I'd like to add a few extra tricks that are available in the vanilla Puzzlescript editor, but easily overlooked (and, of course, also available here):
 - Ctrl + Click a level to load it immediately. (This also works for levels printed in the console.)
 - Alt + Drag will allow you to do a grid selection, which makes editing sprites and level a lot less tiresome in some cases.
+- There's an alternate way of sharing the game if the SHARE option in the engine is not working for you:
+  1) Log into Github Gists, then make a gist with a file called `script.txt`, and copy your Puzzlescript source code in there. 
+  2) Save the project, and you should get an URL like `https://gist.github.com/Auroriax/deda0618eb725a5d71ed60ec6fbbc0aa`. 
+  3) Now, you can link to your project by appending the last bit of that url to `https://auroriax.github.io/PuzzleScript/play.html?p=`. So in this example, you'd get `https://auroriax.github.io/PuzzleScript/play.html?p=65c0e7ab38cfc25806e11a6dcacfb3ad`. 
+And you can also use this to update your game later, so it's super handy!
