@@ -11,7 +11,7 @@ Any changes you make with this will be included in the undo history of the level
 Currently the prelude flags that support this are:
 * `zoomscreen`
 * `flickscreen`
-* `smoothscroll`
+* `smoothscreen`
 * `key_repeat_interval`
 * `realtime_interval`
 * `again_interval`
