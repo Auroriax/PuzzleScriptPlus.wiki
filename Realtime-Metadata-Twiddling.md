@@ -1,0 +1,1 @@
+Documentation WIP, in the meanwhile you can check [this explanation](https://gist.github.com/minotalen/e35a7e6f6eaf55dfb2faae80b845ff82) by minotalen and the [example here](https://auroriax.github.io/PuzzleScript/editor.html?hack=de624c8153b6661b38177257f2c0daff).
