@@ -30,6 +30,6 @@ You use these special keywords like this:
 [> Player | WipeButton] -> realtime_interval wipe
 ```
 
-**You can check [this example](https://auroriax.github.io/PuzzleScript/editor.html?hack=de624c8153b6661b38177257f2c0daff) if you want to test it out.**
+**To see an example, open the editor, then click Load Examples > "Realtime Metadata Twiddling".**
 
 _Special thanks to minotalen for writing [the original version](https://gist.github.com/minotalen/e35a7e6f6eaf55dfb2faae80b845ff82) of this article!_
