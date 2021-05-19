@@ -53,3 +53,5 @@ transparent transparent transparent black
 ```
 
 By applying `transparent` tactically, we can essentially wrap four non-overlapping sprites into one.
+
+**To see an example, open the editor, then click Load Examples > "Sprite Cloning".**
