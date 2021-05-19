@@ -1,5 +1,3 @@
-**The syntax for this has been changed from `>` to `copy:`.**
-
 If you're making a game with a lot of very similar sprites, this technique will help you to avoid sprite data duplication.
 
 Say we have two walls, `Wall` and `AltWall`. In classic Puzzlescript, you'd define them like this in the OBJECTS section:
