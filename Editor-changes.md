@@ -9,6 +9,8 @@ This page lists major changes that don't influence the games themselves, but do 
 - In the level editor, you can scroll the mouse wheel to jump from one item to the next.
 - If you save a project, the current `title` will be displayed in a console message, so you can double check if it saved under the right name.
 - Share works, but it uses the alternate Github authentication method from [Clément Sparrow's Patternscript](https://github.com/ClementSparrow/Pattern-Script). You can [see more info & log in here](https://auroriax.github.io/PuzzleScript/auth_pat.html).
+- There are some new examples, see the "Load Example" dropdown in the editor.
+  - Need more? [I maintain a collection on itch with games & other stuff that were made using this fork](https://itch.io/c/1609485/made-with-puzzlescript).
 
 ## Tricks from Vanilla Puzzlescript
 I'd like to add a few extra tricks that are available in the vanilla Puzzlescript editor, but easily overlooked (and, of course, also available here):
