@@ -15,6 +15,10 @@ Currently the prelude flags that support this are:
 * `key_repeat_interval`
 * `realtime_interval`
 * `again_interval`
+* `background_color`
+* `text_color` (for `message`)
+* `noundo` (set to anything to enable and `wipe` to disable, see below)
+* `norestart` (set to anything to enable and `wipe` to disable, see below)
 
 You can also combine these directives with rule patterns and other flags like ``nosave`` and ``again``. Just like with `message`, the prelude flag needs to be the rightmost argument in the rule:
 ```
