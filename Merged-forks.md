@@ -24,3 +24,4 @@ This adds a single feature that is especially useful for worlds that take place 
 
 Notes:
 - Acts strangely for mouse-controlled games, you can still place objects outside of the radius using the mouse.
+- I've implemented it with somedifferences compared to Jack Lance's fork, especially with how the radius is determined. So radius behavior & range could differ slightly.
