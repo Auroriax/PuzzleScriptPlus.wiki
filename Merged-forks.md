@@ -13,7 +13,7 @@ Notes:
 - I haven't touched the solver code, which means that it will only work for keyboard-controlled games!
 
 ## [Dario Zubovic's branch](https://github.com/dario-zubovic/PuzzleScript)
-Adds in variable sprite size, level selection, and a few more things (including the [smoothscreen patch by sftrabbit](https://github.com/sftrabbit/PuzzleScript-smoothscreen)). [More info here](https://dario-zubovic.github.io/PuzzleScript/Documentation/differences.html).
+Adds in variable sprite size, level selection, ability to use a base64-encoded font, and a few more things (including the [smoothscreen patch by sftrabbit](https://github.com/sftrabbit/PuzzleScript-smoothscreen)). [More info here](https://dario-zubovic.github.io/PuzzleScript/Documentation/differences.html).
 
 Notes:
 - The level select looks slightly different from Dario's fork, mostly to fit more levels on the screen.
