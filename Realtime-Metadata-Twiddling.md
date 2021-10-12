@@ -36,4 +36,22 @@ You use these special keywords like this:
 
 **To see an example, open the editor, then click Load Examples > "Realtime Metadata Twiddling".**
 
+# Special cases
+
+## `noundo`
+
+Once a turn ends with `noundo` being set, that turn becomes *irreversible*, meaning you can't undo back past it. This is different from using the `nosave` command, which will only avoid saving the *current* turn to the undo stack. So if you have:
+
+```
+[> Player | no SkipUndo] -> noundo wipe
+[> Player | SkipUndo] -> noundo yes
+
+[> Player | SkipSave] -> nosave
+```
+
+It'll work like this ([code here](https://auroriax.github.io/PuzzleScript/editor.html?hack=b1c465cf3860ec2d7d7dd166883c60d5)):
+
+[[/img/ps_undoexample.gif]]
+
+
 _Special thanks to minotalen for writing [the original version](https://gist.github.com/minotalen/e35a7e6f6eaf55dfb2faae80b845ff82) of this article!_
